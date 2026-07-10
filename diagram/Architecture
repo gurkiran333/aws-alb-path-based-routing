@@ -1,0 +1,38 @@
+                                   Internet
+                                       │
+                                       ▼
+                    ┌─────────────────────────────────┐
+                    │  Application Load Balancer      │
+                    │      HTTP Listener (Port 80)    │
+                    └─────────────────────────────────┘
+                                       │
+                    ┌──────────────────┴──────────────────┐
+                    │                                     │
+               Path: /mail/*                        Path: /web/*
+                    │                                     │
+                    ▼                                     ▼
+          ┌──────────────────┐                 ┌──────────────────┐
+          │ Mail Target Group│                 │ Web Target Group │
+          └──────────────────┘                 └──────────────────┘
+                    │                                     │
+                    └──────────────────┬──────────────────┘
+                                       │
+                                       ▼
+                         EC2 Instances (Amazon Linux 2023)
+                          mail-server      web-server
+                                       │
+                                       ▼
+                              Nginx Web Server
+                              (Port 80 Enabled)
+                                       │
+                                       ▼
+                    /usr/share/nginx/html/index.html
+
+────────────────────────────────────────────────────────────────────
+
+              Launch Template
+                     │
+                     ▼
+        Custom AMI (Golden Image)
+  Amazon Linux 2023 + Nginx Installed
+      Nginx Service Enabled

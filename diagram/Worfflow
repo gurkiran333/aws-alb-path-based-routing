@@ -1,0 +1,44 @@
+                          Project Workflow
+
+                   Launch Base EC2 Instance
+                            │
+                            ▼
+              Install & Configure Nginx
+                            │
+                            ▼
+              Enable Nginx Service
+                            │
+                            ▼
+          Create Custom AMI (Golden Image)
+                            │
+                            ▼
+              Create Launch Template
+                            │
+                            ▼
+      Launch Mail & Web EC2 Instances
+          using the Launch Template
+                            │
+                            ▼
+         Customize Web Pages (index.html)
+                            │
+                            ▼
+             Create Target Groups
+                            │
+                            ▼
+      Register EC2 Instances
+                            │
+                            ▼
+      Create Application Load Balancer
+                            │
+                            ▼
+          Configure Listener Rules
+                            │
+                            ▼
+        Verify Target Group Health
+                            │
+                            ▼
+          Test Path-Based Routing
+                            │
+                            ▼
+         Future Enhancement:
+        Auto Scaling Group + CloudWatch
