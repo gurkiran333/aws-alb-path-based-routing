@@ -109,20 +109,32 @@ Instead of repeating the same installation and configuration steps for every ser
 
 ---
 
+## Documentation
+
+- [Web Server Configuration](./ec2-configuration/Web-server.md)
+- [Custom AMI Creation Steps](./ec2-configuration/CustomAMI-creation-steps.md)
+- [Target Group 1](./target-groups/target-group1.md)
+- [Target Group 2](./target-groups/target-group2.md)
+- [Application Load Balancer](./ALB.md)
+- [Testing & Validation](./testing.md)
+
+---
+
 # Repository Structure
 
 ```text
 AWS-AUTOSCALING-ALB-ROUTE-BASED/
 
 ├── README.md
+│
 ├── diagram/
 │   ├── Architecture
 │   └── Workflow
 │
 ├── ec2-configuration/
-│   ├── Golden-AMI.md
 │   ├── Mail-server.md
-│   └── Web-server.md
+│   ├── Web-server.md
+│   └── CustomAMI-creation-steps.md
 │
 ├── target-groups/
 │   ├── target-group1.md
